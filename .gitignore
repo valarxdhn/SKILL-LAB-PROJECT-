@@ -1,0 +1,9 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local dependency and build output
+node_modules/
+.next/
+dist/
